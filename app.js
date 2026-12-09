@@ -30,7 +30,7 @@
     TAG = { std: "STANDARD", use: "UTILE", niche: "NICHE" };
   const LS = "lp-state-v1", // localStorage key
     REVIEW_DAYS = 45;
-  const REPO = "https://github.com/exiasunn/REPO";
+  const REPO = "https://github.com/exiasunn/learning-path-cyber";
   // Escape text before inserting it into HTML (prevents XSS from user notes or imports).
   const esc = (s) =>
     String(s ?? "").replace(
