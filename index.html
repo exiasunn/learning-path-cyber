@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning Path — Cyber</title>
+    <meta
+      name="description"
+      content="Interactive map of cybersecurity skills, in French: concepts, resources, tools and progress tracking."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+  default-src 'self';
+  script-src 'self';
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com;
+  img-src 'self';
+  connect-src 'self';
+  object-src 'none';
+  base-uri 'self';
+  form-action 'none'"
+    />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="brand">LEARNING<i>//</i>PATH</h1>
+      <nav aria-label="Vues">
+        <a href="#map">MAP</a><a href="#status">STATUS</a><a href="#quest">QUEST</a
+        ><a href="#system">SYSTEM</a>
+      </nav>
+      <div class="srch">
+        <input
+          id="q"
+          type="search"
+          placeholder="/ chercher un concept, un outil"
+          aria-label="Chercher"
+          autocomplete="off"
+        />
+        <ul id="res" role="listbox"></ul>
+      </div>
+      <div class="hud">
+        <span>CORE <b id="hudCore">0%</b></span
+        ><span>RANK <b id="hudRank">—</b></span
+        ><span class="sync on">SAVED LOCALLY</span>
+      </div>
+    </header>
+    <main>
+      <section id="view">
+        <div class="v wrap" id="v-map"></div>
+        <div class="v wrap" id="v-status"></div>
+        <div class="v wrap" id="v-quest"></div>
+        <div class="v wrap" id="v-system"></div>
+      </section>
+      <aside id="panel" aria-live="polite"></aside>
+    </main>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
