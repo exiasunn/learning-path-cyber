@@ -1,6 +1,6 @@
 # Learning Path Cyber
 
-Carte interactive de compétences en cybersécurité, conçue pour structurer mon propre apprentissage de la cybersécurité, puis partagée avec d'autres étudiants.
+Carte interactive de compétences en cybersécurité, conçue pour structurer mon propre apprentissage, puis partagée avec d'autres étudiants.
 
 **Site :** <https://exiasunn.github.io/learning-path-cyber/>
 
